@@ -5,14 +5,14 @@
 | Study | Metacognitive Scaffolds Create Productive Friction for AI-Assisted Knowledge Work |
 | Authors | Viktor Kewenig, Lev Tankelevitch, Sean Rintel, Advait Sarkar and Abigail Sellen, 2026 |
 | Version used | arXiv 2610.30945, version 1, 22 October 2026, https://arxiv.org/abs/2610.30945 |
-| Census score before | 3 of 7: method described in detail (an online experiment with 297 workers, essays scored by a language model on a printed rubric, and a mixed model with its covariates); no code or data published |
-| Census score after | 4 of 7: code written from the paper, from the participant records to the mixed model of Table A7, tested on made-up records; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail (an online experiment with 297 workers, essays scored by a language model on a printed rubric, and a mixed model with its covariates); no code or data published |
+| Census score after | 3 of 6: code written from the paper, from the participant records to the mixed model of Table A7, tested on made-up records; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 4.70 dollars at API list prices: 2.45 for the searches, the code and its checks and 2.25 for the second check and this repository |
 
 ## 1. Summary
-The authors published no code and no data, so no step from their records to the main result could be run. This repository adds code, written from the paper, that goes from the participant records the paper describes to the treatment coefficient of the essay-quality model (0.089 points on the 1 to 4 scale in Task 1, Table 2 and Table A7). It has never run on the authors' records, which are private; it was tested on made-up records of the same layout, so the score rises to 4 and not higher.
+The authors published no code and no data, so no step from their records to the main result could be run. This repository adds code, written from the paper, that goes from the participant records the paper describes to the treatment coefficient of the essay-quality model (0.089 points on the 1 to 4 scale in Task 1, Table 2 and Table A7). It has never run on the authors' records, which are private; it was tested on made-up records of the same layout, so the score rises to 3 and not higher.
 
 ## 2. What the authors published
 The paper only: no code, no data, no supplement. The arXiv source holds Figure 3 as a drawing of essay scores, which lacks the topics, participant links and covariates that the model needs, so it is not counted as published data. Places searched by the census project: the arXiv page and its source files, the Microsoft Research pages of the paper and of its project, the first author's web page and GitHub account, the Promptions repository of Microsoft, GitHub, Zenodo, Hugging Face and a search of OSF (26 December 2026; OSF and Harvard Dataverse refused the script that day). On 29 December 2026: three GitHub repository searches (title words, the first author's account, the first author's name), a DataCite search by title, and the arXiv page again (still only version 1, no extra files). Nothing new was found.
