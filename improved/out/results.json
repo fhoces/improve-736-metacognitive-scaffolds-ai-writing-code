@@ -1,0 +1,119 @@
+{
+ "records": "made-up",
+ "primary": {
+  "formula": "quality ~ scaffold * second_task + topic_city + cov_writing_purpose + cov_ai_use_freq + cov_skill + cov_task_decomp + cov_ai_evaluating + cov_ai_prompting",
+  "n_essays": 594,
+  "n_participants": 297,
+  "task1_scaffold_vs_control": 0.15199349003009463,
+  "task1_se": 0.03086325338788888,
+  "task2_prev_scaffold_vs_unscaffolded": 0.05830972665863558,
+  "task2_se": 0.03086325338788888,
+  "interaction": -0.09368376337145905,
+  "interaction_se": 0.03553618872684976,
+  "second_vs_first_control": 0.04490329713845169,
+  "topic_city_vs_hybrid": -0.1812483203175179,
+  "random_intercept_variance": 0.02360661626737298,
+  "residual_variance": 0.04675299636789345,
+  "converged": true,
+  "fixed_effects": {
+   "Intercept": 2.389919812009794,
+   "scaffold": 0.15199349003009463,
+   "second_task": 0.04490329713845169,
+   "scaffold:second_task": -0.09368376337145905,
+   "topic_city": -0.1812483203175179,
+   "cov_writing_purpose": 0.03240435316711734,
+   "cov_ai_use_freq": 0.00796409132993685,
+   "cov_skill": 0.032859143613737415,
+   "cov_task_decomp": 0.013772750916116377,
+   "cov_ai_evaluating": 0.019717485586275726,
+   "cov_ai_prompting": 0.01858794468008339
+  },
+  "standard_errors": {
+   "Intercept": 0.09323922223355333,
+   "scaffold": 0.03086325338788888,
+   "second_task": 0.02548348625472536,
+   "scaffold:second_task": 0.03553618872684976,
+   "topic_city": 0.01776809436342487,
+   "cov_writing_purpose": 0.02548256478284896,
+   "cov_ai_use_freq": 0.010667931579031063,
+   "cov_skill": 0.015374824089137736,
+   "cov_task_decomp": 0.012495287164262221,
+   "cov_ai_evaluating": 0.006413083974479716,
+   "cov_ai_prompting": 0.0066996964053382575
+  }
+ },
+ "plus_log_time": {
+  "formula": "quality ~ scaffold * second_task + topic_city + cov_writing_purpose + cov_ai_use_freq + cov_skill + cov_task_decomp + cov_ai_evaluating + cov_ai_prompting + log_seconds",
+  "n_essays": 594,
+  "n_participants": 297,
+  "task1_scaffold_vs_control": 0.14336750295041933,
+  "task1_se": 0.03413087784240644,
+  "task2_prev_scaffold_vs_unscaffolded": 0.05811292271450391,
+  "task2_se": 0.030867615672203277,
+  "interaction": -0.08525458023591542,
+  "interaction_se": 0.03834490311144019,
+  "second_vs_first_control": 0.045399530526904756,
+  "topic_city_vs_hybrid": -0.18077781838380075,
+  "random_intercept_variance": 0.023438493451207035,
+  "residual_variance": 0.04693316410825478,
+  "converged": true,
+  "fixed_effects": {
+   "Intercept": 2.2658203186400736,
+   "scaffold": 0.14336750295041933,
+   "second_task": 0.045399530526904756,
+   "scaffold:second_task": -0.08525458023591542,
+   "topic_city": -0.18077781838380075,
+   "cov_writing_purpose": 0.03244999426296056,
+   "cov_ai_use_freq": 0.008091946194214892,
+   "cov_skill": 0.03294724820220153,
+   "cov_task_decomp": 0.013931978244158271,
+   "cov_ai_evaluating": 0.019944294927697594,
+   "cov_ai_prompting": 0.018660326893867787,
+   "log_seconds": 0.01766896036495914
+  },
+  "standard_errors": {
+   "Intercept": 0.22935703242868963,
+   "scaffold": 0.03413087784240644,
+   "second_task": 0.025546290479111847,
+   "scaffold:second_task": 0.03834490311144019,
+   "topic_city": 0.017820021192494196,
+   "cov_writing_purpose": 0.025461509390331327,
+   "cov_ai_use_freq": 0.010661254957641017,
+   "cov_skill": 0.015362770554450107,
+   "cov_task_decomp": 0.012487801081831876,
+   "cov_ai_evaluating": 0.006419194015660873,
+   "cov_ai_prompting": 0.006695246003193146,
+   "log_seconds": 0.029839592234842404
+  }
+ },
+ "sample_log": [
+  [
+   "entered",
+   342
+  ],
+  [
+   "no essay for both tasks",
+   44
+  ],
+  [
+   "both essays, baseline not saved",
+   1
+  ],
+  [
+   "analytic sample",
+   297
+  ],
+  [
+   "analytic sample, control",
+   144
+  ],
+  [
+   "analytic sample, scaffold",
+   153
+  ],
+  [
+   "essays scored",
+   594
+  ]
+ ]
+}

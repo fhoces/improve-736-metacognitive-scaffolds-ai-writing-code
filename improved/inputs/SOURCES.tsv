@@ -1,0 +1,7 @@
+file	address	date	sha256	note
+paper/2610.30945v1.pdf	https://arxiv.org/pdf/2610.30945v1	2026-11-23	3ba6f5d453709e12ce87ed72376c8555b4b86df11d77692bed6b5c4903e85acc	arXiv version 1 PDF, saved by the census project; read at run time for the rubric of Table A1
+assignment.csv	private (authors)	-	-	condition and topic order of 342 entered participants; made-up stand-in from code/make_fake.py
+baseline_survey.csv	private (authors)	-	-	baseline items of Table A6; made-up stand-in
+essays.jsonl	private (authors)	-	-	essays of both tasks with time on task; made-up stand-in
+judge_answers.jsonl	private (authors)	-	-	five judge runs per de-formatted essay, items A to G; made-up stand-in
+calibration_essays.jsonl	private (authors)	-	-	10 human-rated calibration essays; made-up stand-in

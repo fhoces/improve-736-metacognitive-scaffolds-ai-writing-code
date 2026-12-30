@@ -1,0 +1,31 @@
+check	ours	compared with	result
+entered participants	342	342	passed
+essays in the model	594	594	passed
+participant groups in the model	297	297	passed
+control participants	144	144	passed
+scaffold participants	153	153	passed
+number of rubric items in the analysis file	7	7	passed
+composite minimum >= 1	1.8857	1	passed
+composite maximum <= 4	3.6286	4	passed
+composite equals mean of item means (max gap)	4.440892098500626e-16	0	passed
+log time equals log of each essay's own seconds (max gap)	8.881784197001252e-16	0	passed
+essays per participant (set of counts)	[2]	[2]	passed
+Task 1 contrast: ours vs independent R (lme4)	0.151993	0.151993	passed
+Task 1 s.e.: ours vs independent R (lme4)	0.030863	0.030863	passed
+Task 2 contrast: ours vs independent R (lme4)	0.05831	0.05831	passed
+Task 2 s.e.: ours vs independent R (lme4)	0.030863	0.030863	passed
+essays: ours vs independent R	594	594	passed
+robustness Task 1 contrast: ours vs independent R (lme4)	0.143368	0.143368	passed
+robustness log time coefficient: ours vs independent R (lme4)	0.017669	0.017669	passed
+made-up Task 1 effect recovered within 3 s.e.	0.152	0.15	passed
+made-up Task 2 effect recovered within 3 s.e.	0.0583	0.1	passed
+made-up topic effect recovered within 3 s.e.	-0.1812	-0.18	passed
+made-up participant variance recovered (within half to double)	0.0236	0.0256	passed
+model converged	True	True	passed
+rubric criteria read from the PDF	7	7	passed
+rubric score descriptions read from the PDF	28	28	passed
+prompt holds every rubric line	35	35	passed
+de-format: markup stripped, words and order kept	'Title here\n\nBold and it text with spaces.\n\nitem one\nitem two\n\nEnd.'	'Title here\n\nBold and it text with spaces.\n\nitem one\nitem two\n\nEnd.'	passed
+calibration essays cut at 1,800 characters (longest; longest before the cut)	1800	1800; 5220	passed
+ten calibration essays	10	10	passed
+one distinct prompt per essay	594	594	passed

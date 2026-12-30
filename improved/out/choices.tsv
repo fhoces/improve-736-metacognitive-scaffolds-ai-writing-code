@@ -1,0 +1,16 @@
+choice	setting	value	where in the paper
+C1	estimation	"REML"	not stated (section 3.5.1); default of lme4 and statsmodels
+C2	condition_coding	{"scaffold": 1, "control": 0}	Table A7 'Task 1: scaffold vs control'
+C3	second_task_coding	{"1": 0, "2": 1}	Table A7 'Second vs first task (control)'
+C4	topic_coding	{"city_workweek": 1, "hybrid_launch": 0}	Table A7 'Topic: city workweek vs hybrid launch'
+C5	writing_purpose_options	["professional writing", "creative writing"]	section 3.4.6; Table A6 item AI-use 2; Table A7 'Baseline writing purpose'
+C6	ai_use_frequency_levels	["once per month", "once per week", "a few times per week", "daily", "a few times daily"]	Table A6 item AI-use 1, coded 1-5
+C7	skill_levels	["beginner", "novice", "intermediate", "advanced", "expert"]	Table A6 item Skill, coded 1-5
+C8	task_decomposition_item	"meta_5"	section 3.4.6; Table A6 item Meta 5
+C9	ai_prompting_item	"ai_meta_1"	section 3.4.6; Table A6 item AI-meta 1
+C10	ai_evaluating_item	"ai_meta_5"	section 3.4.6; Table A6 item AI-meta 5
+C11	centre_covariates	false	not stated; changes only the intercept
+C12	prompt_wording	"ours"	exact judge prompt not printed (section 3.4.1)
+C13	missing_item_is_stop	true	not stated; Table A1 levels are integers
+C15	calibration_deformatted	true	not stated (section 3.4.1): calibration essays de-formatted like the scored essays, then cut at 1,800 characters
+C14	robustness_log_time	true	section 3.5.1 and Table A7 right column: + log time on task (seconds)
